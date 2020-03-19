@@ -1,4 +1,4 @@
-![中文介绍](https://github.com/HMS-MLKit/HUAWEI-HMS-MLKit-Sample/wiki/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0-HUAWEI-HMS-MLKit-Sample-%E7%99%BE%E7%A7%91!)
+[中文介绍](https://github.com/HMS-MLKit/HUAWEI-HMS-MLKit-Sample/wiki/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0-HUAWEI-HMS-MLKit-Sample-%E7%99%BE%E7%A7%91!)
 # Resources
 ## Developer Guides
 
