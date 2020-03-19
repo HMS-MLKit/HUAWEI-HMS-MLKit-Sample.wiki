@@ -1,3 +1,4 @@
+[English Reference](https://github.com/HMS-MLKit/HUAWEI-HMS-MLKit-Sample/wiki/Welcome-to-the-HUAWEI-HMS-MLKit-Sample-wiki!)
 # 关于华为机器学习服务SDK的资源：
 
 ## 开发指南：
